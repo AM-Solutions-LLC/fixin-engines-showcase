@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="412" viewBox="0 0 888 412" role="img" aria-label="Architecture diagram. Built offline: engines are trained in PyTorch on NVIDIA GPUs with one temperature per head, converted to Core ML and TensorFlow Lite and checked against the original, then published: the pack is checked, the catalog is signed with Ed25519 and every file is named by its SHA-256. Delivery: the free engines are built into every app, and newer engines are listed in a signed catalog, one per runtime, that any of three sources can serve. On the device: the updater checks the signature, refuses a catalog older than the last one accepted and checks every file's SHA-256, installing all or nothing; the engine picker offers the free engines plus the ones the plan includes; the diagnosis runs in Core ML on iPhone and iPad or TensorFlow Lite on Android and Windows, and answers with a domain, a category and a specific guess. Updates arrive over Wi-Fi by default, about every six hours or when you ask.">
+<defs><style>
+ .flow{stroke-dasharray:4 5;animation:fl 1.4s linear infinite} @keyframes fl{to{stroke-dashoffset:-9}}
+ @media (prefers-reduced-motion: reduce){.flow{animation:none}}
+</style></defs>
+<rect width="888" height="412" rx="18" fill="#05060d"/>
+<rect x="0.5" y="0.5" width="887" height="411" rx="18" fill="none" stroke="#3E48DA" stroke-opacity="0.35"/>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+ <text x="24" y="40" fill="#9B95AD" font-size="14" font-weight="700" letter-spacing="2">HOW AN ENGINE GETS TO A DIAGNOSIS</text>
+ <rect x="600.7" y="62" width="273.3" height="310" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="#3E48DA" stroke-opacity="0.35"/>
+ <text x="610.7" y="84" fill="#9B95AD" font-size="12" font-weight="700" letter-spacing="1.8">ON THE DEVICE</text>
+ <rect x="307.3" y="62" width="273.3" height="310" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="#3E48DA" stroke-opacity="0.35"/>
+ <text x="317.3" y="84" fill="#9B95AD" font-size="12" font-weight="700" letter-spacing="1.8">DELIVERY</text>
+ <rect x="14.0" y="62" width="273.3" height="310" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="#3E48DA" stroke-opacity="0.35"/>
+ <text x="24.0" y="84" fill="#9B95AD" font-size="12" font-weight="700" letter-spacing="1.8">BUILT OFFLINE</text>
+ <rect x="24.0" y="98.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="38.0" y="122.0" fill="#1C298D" font-size="15" font-weight="700">Train</text>
+ <text x="38.0" y="142.0" fill="#4A4F6A" font-size="12.5">PyTorch on NVIDIA GPUs, one</text>
+ <text x="38.0" y="158.0" fill="#4A4F6A" font-size="12.5">temperature per head</text>
+ <rect x="24.0" y="192.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="38.0" y="216.0" fill="#1C298D" font-size="15" font-weight="700">Convert and check</text>
+ <text x="38.0" y="236.0" fill="#4A4F6A" font-size="12.5">Core ML and TensorFlow Lite,</text>
+ <text x="38.0" y="252.0" fill="#4A4F6A" font-size="12.5">checked against the original</text>
+ <rect x="24.0" y="286.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="38.0" y="310.0" fill="#1C298D" font-size="15" font-weight="700">Publish</text>
+ <text x="38.0" y="330.0" fill="#4A4F6A" font-size="12.5">pack checked, catalog signed,</text>
+ <text x="38.0" y="346.0" fill="#4A4F6A" font-size="12.5">files named by SHA-256</text>
+ <rect x="317.3" y="192.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="331.3" y="216.0" fill="#1C298D" font-size="15" font-weight="700">Built into the app</text>
+ <text x="331.3" y="236.0" fill="#4A4F6A" font-size="12.5">the free engines ship in every app</text>
+ <rect x="317.3" y="286.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="331.3" y="310.0" fill="#1C298D" font-size="15" font-weight="700">Signed catalog</text>
+ <text x="331.3" y="330.0" fill="#4A4F6A" font-size="12.5">one per runtime, from any of three</text>
+ <text x="331.3" y="346.0" fill="#4A4F6A" font-size="12.5">sources</text>
+ <rect x="610.7" y="98.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="624.7" y="122.0" fill="#1C298D" font-size="15" font-weight="700">Diagnosis</text>
+ <text x="624.7" y="142.0" fill="#4A4F6A" font-size="12.5">Core ML or TensorFlow Lite:</text>
+ <text x="624.7" y="158.0" fill="#4A4F6A" font-size="12.5">domain, category, specific guess</text>
+ <rect x="610.7" y="192.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="624.7" y="216.0" fill="#1C298D" font-size="15" font-weight="700">Engine picker</text>
+ <text x="624.7" y="236.0" fill="#4A4F6A" font-size="12.5">free engines plus the ones your</text>
+ <text x="624.7" y="252.0" fill="#4A4F6A" font-size="12.5">plan includes</text>
+ <rect x="610.7" y="286.0" width="253.3" height="72" rx="12" fill="#3E48DA"/>
+ <text x="624.7" y="310.0" fill="#FFFFFF" font-size="15" font-weight="700">Updater</text>
+ <text x="624.7" y="330.0" fill="#DCE0FF" font-size="12.5">signature, never older, every</text>
+ <text x="624.7" y="346.0" fill="#DCE0FF" font-size="12.5">file's SHA-256, all or nothing</text>
+ <path class="flow" d="M150.7 172.0V188.0" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M145.7 183.0l5 5 5-5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M150.7 266.0V282.0" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M145.7 277.0l5 5 5-5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M279.3 228.0H313.3" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M308.3 223.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M279.3 322.0H313.3" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M308.3 317.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M572.7 228.0H606.7" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M601.7 223.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M572.7 322.0H606.7" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M601.7 317.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M737.3 284.0V268.0" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M732.3 273.0l5 -5 5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M737.3 190.0V174.0" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M732.3 179.0l5 -5 5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="24" y="394" fill="#6E6987" font-size="12">Updates arrive over Wi-Fi by default, about every six hours or when you ask.</text>
+</g>
+</svg>

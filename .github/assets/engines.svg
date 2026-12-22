@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="236" viewBox="0 0 888 236" role="img" aria-label="fixin diagnosis engines, oldest to newest: Ruby 3.9, Sapphire 4.3 and 4.8, Emerald 5.0 and 5.3, and Amethyst 6.0, the engine shipping now.">
+<defs>
+ <linearGradient id="track" gradientUnits="userSpaceOnUse" x1="120" y1="0" x2="768" y2="0">
+  <stop offset="0" stop-color="#E5245B"/><stop offset="0.333" stop-color="#2E6BE6"/><stop offset="0.667" stop-color="#1FB57A"/><stop offset="1" stop-color="#9B6BE0"/>
+ </linearGradient>
+ <radialGradient id="aglow"><stop offset="0" stop-color="#9B6BE0" stop-opacity="0.55"/><stop offset="1" stop-color="#9B6BE0" stop-opacity="0"/></radialGradient>
+ <radialGradient id="spark"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.4" stop-color="#DCD2FF" stop-opacity="0.8"/><stop offset="1" stop-color="#9B6BE0" stop-opacity="0"/></radialGradient>
+ <g id="gem">
+  <path d="M-18 -6L-10 -16H10L18 -6L0 18Z"/>
+  <path d="M-18 -6H18M-10 -16L-5 -6L0 18L5 -6L10 -16M-5 -6L0 -16L5 -6" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.2" stroke-linejoin="round"/>
+ </g>
+ <style>
+  .run{animation:run 4.5s cubic-bezier(.45,0,.55,1) infinite} @keyframes run{0%{transform:translateX(0);opacity:0}8%{opacity:1}88%{opacity:1}100%{transform:translateX(648px);opacity:0}}
+  .ring{animation:ring 2.4s ease-out infinite;transform-origin:768px 104px} @keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.45);opacity:0}}
+  .pulse{animation:p 2.4s ease-in-out infinite} @keyframes p{0%,100%{opacity:1}50%{opacity:.35}}
+  @media (prefers-reduced-motion: reduce){.run,.ring,.pulse{animation:none} .run{opacity:0}}
+ </style>
+</defs>
+<rect width="888" height="236" rx="18" fill="#05060d"/>
+<rect x="0.5" y="0.5" width="887" height="235" rx="18" fill="none" stroke="#3E48DA" stroke-opacity="0.35"/>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+ <text x="24" y="44" fill="#9B95AD" font-size="14" font-weight="700" letter-spacing="2">DIAGNOSIS ENGINES</text>
+
+ <rect x="120" y="102.5" width="648" height="3" rx="1.5" fill="url(#track)" opacity="0.75"/>
+ <circle class="run" cx="120" cy="104" r="9" fill="url(#spark)"/>
+
+ <circle cx="768" cy="104" r="62" fill="url(#aglow)"/>
+ <circle class="ring" cx="768" cy="104" r="32" fill="none" stroke="#9B6BE0" stroke-width="2"/>
+
+ <g>
+  <circle cx="120" cy="104" r="30" fill="#05060d" stroke="#E5245B" stroke-opacity="0.45" stroke-width="1.5"/>
+  <use href="#gem" x="120" y="104" fill="#E5245B"/>
+  <circle cx="336" cy="104" r="30" fill="#05060d" stroke="#2E6BE6" stroke-opacity="0.45" stroke-width="1.5"/>
+  <use href="#gem" x="336" y="104" fill="#2E6BE6"/>
+  <circle cx="552" cy="104" r="30" fill="#05060d" stroke="#1FB57A" stroke-opacity="0.45" stroke-width="1.5"/>
+  <use href="#gem" x="552" y="104" fill="#1FB57A"/>
+  <circle cx="768" cy="104" r="32" fill="#0B0820" stroke="#9B6BE0" stroke-width="2"/>
+  <use href="#gem" transform="translate(768 104) scale(1.2)" fill="#9B6BE0"/>
+ </g>
+
+ <g text-anchor="middle">
+  <text x="120" y="164" fill="#FFFFFF" font-size="18" font-weight="700">Ruby</text>
+  <text x="120" y="186" fill="#9B95AD" font-size="14">3.9</text>
+  <text x="336" y="164" fill="#FFFFFF" font-size="18" font-weight="700">Sapphire</text>
+  <text x="336" y="186" fill="#9B95AD" font-size="14">4.3 · 4.8</text>
+  <text x="552" y="164" fill="#FFFFFF" font-size="18" font-weight="700">Emerald</text>
+  <text x="552" y="186" fill="#9B95AD" font-size="14">5.0 · 5.3</text>
+  <text x="768" y="164" fill="#FFFFFF" font-size="18" font-weight="700">Amethyst</text>
+  <text x="768" y="186" fill="#C9B6F2" font-size="14" font-weight="700">6.0</text>
+ </g>
+
+ <g>
+  <rect x="700" y="200" width="136" height="22" rx="11" fill="#9B6BE0" fill-opacity="0.18" stroke="#9B6BE0" stroke-opacity="0.7"/>
+  <circle class="pulse" cx="716" cy="211" r="4" fill="#2ea043"/>
+  <text x="726" y="215.5" fill="#EDEBF5" font-size="11" font-weight="700" letter-spacing="1.2">SHIPPING NOW</text>
+ </g>
+ <text x="864" y="44" text-anchor="end" fill="#6E6987" font-size="13">oldest → newest</text>
+</g>
+</svg>
